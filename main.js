@@ -8,7 +8,8 @@ let interval = 0
 const colors = ['red', 'green','blue', 'yellow', 'purple']
 const shapes = [
     'circle(50% at 50% 50%)',
-    'polygon(50% 0%, 0% 100%, 100% 100%)'
+    'polygon(50% 0%, 0% 100%, 100% 100%)',
+    'polygon(0 0, 100% 0, 100% 100%, 0% 100%)';
 ];
 
 
