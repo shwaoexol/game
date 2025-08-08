@@ -47,6 +47,5 @@ body {
 }
 
 .ball {
-    border-radius: 50%;
     position: absolute;
 }
